@@ -25,7 +25,7 @@ export function writeStoredAuth(payload: StoredAuth | null) {
 }
 
 export const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || 'https://alhamarahomesbd.com/captcha_backend/public',
+  baseURL: (import.meta as any).env?.VITE_API_BASE_URL || 'https://alhamarahomesbd.com/captcha_backend/public',
   headers: {
     Accept: 'application/json',
   },
